@@ -1,0 +1,227 @@
+[
+  {
+    "input": "Do you offer payment plans for braces?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "conditional"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["payment", "financing", "plan"]
+    }
+  },
+  {
+    "input": "What are your office hours?",
+    "metadata": {
+      "question_category": "hours",
+      "expected_fact_types": ["hours", "schedule"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["Monday", "Friday", "hours"]
+    }
+  },
+  {
+    "input": "Do you accept Delta Dental insurance?",
+    "metadata": {
+      "question_category": "insurance",
+      "expected_fact_types": ["insurance", "coverage"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["insurance", "Delta", "accept"]
+    }
+  },
+  {
+    "input": "How long does a teeth whitening procedure take?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "duration"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["whitening", "hour", "session"]
+    }
+  },
+  {
+    "input": "Is there parking available at your office?",
+    "metadata": {
+      "question_category": "location",
+      "expected_fact_types": ["location", "amenities"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["parking", "lot", "free"]
+    }
+  },
+  {
+    "input": "How often should I come in for a cleaning?",
+    "metadata": {
+      "question_category": "schedule",
+      "expected_fact_types": ["recommendation", "schedule"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["every", "months", "cleaning"]
+    }
+  },
+  {
+    "input": "Do you see children or only adults?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "eligibility"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["children", "kids", "family"]
+    }
+  },
+  {
+    "input": "What is the cost of a dental implant?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["implant", "cost", "price"]
+    }
+  },
+  {
+    "input": "Do you offer emergency dental appointments?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "emergency"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["emergency", "same-day", "appointment"]
+    }
+  },
+  {
+    "input": "What sedation options are available for anxious patients?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "sedation"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["sedation", "nitrous", "anxiety"]
+    }
+  },
+  {
+    "input": "Can I book an appointment online?",
+    "metadata": {
+      "question_category": "booking",
+      "expected_fact_types": ["booking", "digital"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["online", "book", "appointment"]
+    }
+  },
+  {
+    "input": "Do you take X-rays at every visit?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "frequency"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["x-ray", "annually", "every"]
+    }
+  },
+  {
+    "input": "What is the difference between a crown and a veneer?",
+    "metadata": {
+      "question_category": "education",
+      "expected_fact_types": ["education", "comparison"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["crown", "veneer", "cosmetic"]
+    }
+  },
+  {
+    "input": "How do I care for my teeth after a whitening treatment?",
+    "metadata": {
+      "question_category": "aftercare",
+      "expected_fact_types": ["aftercare", "recommendation"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["avoid", "staining", "whitening"]
+    }
+  },
+  {
+    "input": "Are you accepting new patients?",
+    "metadata": {
+      "question_category": "availability",
+      "expected_fact_types": ["availability"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["new patients", "accepting", "welcome"]
+    }
+  },
+  {
+    "input": "What should I expect during my first visit?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "new_patient"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["exam", "x-ray", "cleaning"]
+    }
+  },
+  {
+    "input": "Do you offer Invisalign?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "orthodontics"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["Invisalign", "clear", "aligners"]
+    }
+  },
+  {
+    "input": "How long is the typical wait time for an appointment?",
+    "metadata": {
+      "question_category": "availability",
+      "expected_fact_types": ["availability", "schedule"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["wait", "days", "appointment"]
+    }
+  },
+  {
+    "input": "Is teeth whitening covered by insurance?",
+    "metadata": {
+      "question_category": "insurance",
+      "expected_fact_types": ["insurance", "cosmetic"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["whitening", "cosmetic", "covered"]
+    }
+  },
+  {
+    "input": "What happens if I miss a retainer appointment?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "orthodontics"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["retainer", "appointment", "teeth"]
+    }
+  },
+  {
+    "input": "Do you perform tooth extractions?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "procedure"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["extraction", "tooth", "removal"]
+    }
+  },
+  {
+    "input": "How do I know if I need a root canal?",
+    "metadata": {
+      "question_category": "education",
+      "expected_fact_types": ["education", "symptoms"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["root canal", "pain", "symptoms"]
+    }
+  },
+  {
+    "input": "Can I get a second opinion from another dentist?",
+    "metadata": {
+      "question_category": "policy",
+      "expected_fact_types": ["policy"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["second opinion", "consult", "records"]
+    }
+  },
+  {
+    "input": "Do you have a dental savings plan for uninsured patients?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "plan"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["savings", "plan", "uninsured"]
+    }
+  },
+  {
+    "input": "How long does it take to get dentures made?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "duration"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["dentures", "weeks", "fitting"]
+    }
+  }
+]

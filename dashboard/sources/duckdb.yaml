@@ -1,0 +1,4 @@
+name: quality_metrics
+type: duckdb
+options:
+  filename: ../data/quality_metrics.duckdb

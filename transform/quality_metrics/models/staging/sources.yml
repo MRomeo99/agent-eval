@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: "Raw Langfuse score exports loaded by langfuse_exporter.py"
+    tables:
+      - name: raw_langfuse_scores
+        description: "One row per score event from Langfuse API"
+        columns:
+          - name: score_id
+            tests:
+              - not_null
+              - unique
+          - name: trace_id
+            tests:
+              - not_null
+          - name: score_name
+            tests:
+              - not_null
+          - name: score_value
+            tests:
+              - not_null
+          - name: client_id
+            tests:
+              - not_null
+          - name: created_at
+            tests:
+              - not_null

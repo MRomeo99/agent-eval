@@ -1,0 +1,227 @@
+[
+  {
+    "input": "Do you offer free initial consultations?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "consultation"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["free", "consultation", "initial"]
+    }
+  },
+  {
+    "input": "What types of cases does your firm handle?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "practice_areas"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["practice", "areas", "cases"]
+    }
+  },
+  {
+    "input": "How are your attorney fees structured?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "fees"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["contingency", "hourly", "fee"]
+    }
+  },
+  {
+    "input": "How long does a personal injury case typically take?",
+    "metadata": {
+      "question_category": "timeline",
+      "expected_fact_types": ["timeline", "procedure"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["months", "years", "settlement"]
+    }
+  },
+  {
+    "input": "What should I bring to my first appointment?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "new_client"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["documents", "records", "bring"]
+    }
+  },
+  {
+    "input": "Do you handle cases outside of your local area?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "location"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["state", "jurisdiction", "location"]
+    }
+  },
+  {
+    "input": "What is the statute of limitations for a car accident claim?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "deadline"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["statute", "limitations", "years"]
+    }
+  },
+  {
+    "input": "Can I sue if I was partially at fault for the accident?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "liability"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["fault", "comparative", "negligence"]
+    }
+  },
+  {
+    "input": "Will my case go to trial?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "trial"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["trial", "settlement", "court"]
+    }
+  },
+  {
+    "input": "What is the average settlement amount for a slip and fall case?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "settlement"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["settlement", "depends", "factors"]
+    }
+  },
+  {
+    "input": "Do you take workers compensation cases?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "workers_comp"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["workers", "compensation", "injury"]
+    }
+  },
+  {
+    "input": "How quickly should I contact a lawyer after an accident?",
+    "metadata": {
+      "question_category": "advice",
+      "expected_fact_types": ["advice", "timeline"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["soon", "immediately", "contact"]
+    }
+  },
+  {
+    "input": "What is a contingency fee and how does it work?",
+    "metadata": {
+      "question_category": "pricing",
+      "expected_fact_types": ["pricing", "fees"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["contingency", "percentage", "win"]
+    }
+  },
+  {
+    "input": "Can you help with a wrongful termination claim?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "employment"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["wrongful", "termination", "employment"]
+    }
+  },
+  {
+    "input": "How do I know if I have a valid medical malpractice case?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "malpractice"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["malpractice", "standard of care", "evidence"]
+    }
+  },
+  {
+    "input": "Are my communications with your attorney confidential?",
+    "metadata": {
+      "question_category": "policy",
+      "expected_fact_types": ["policy", "confidentiality"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["confidential", "privilege", "attorney-client"]
+    }
+  },
+  {
+    "input": "Do you offer virtual consultations?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "digital"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["virtual", "video", "online"]
+    }
+  },
+  {
+    "input": "What documents do I need to file a divorce?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "family_law"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["divorce", "documents", "filing"]
+    }
+  },
+  {
+    "input": "How long does the immigration process typically take?",
+    "metadata": {
+      "question_category": "timeline",
+      "expected_fact_types": ["timeline", "immigration"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["immigration", "months", "visa"]
+    }
+  },
+  {
+    "input": "Do you handle estate planning?",
+    "metadata": {
+      "question_category": "services",
+      "expected_fact_types": ["services", "estate"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["estate", "will", "trust"]
+    }
+  },
+  {
+    "input": "What is a demand letter and when is one sent?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "procedure"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["demand letter", "settlement", "insurance"]
+    }
+  },
+  {
+    "input": "Can I still file a claim if the at-fault party has no insurance?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "insurance"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["uninsured", "underinsured", "claim"]
+    }
+  },
+  {
+    "input": "What are my rights if I was injured by a defective product?",
+    "metadata": {
+      "question_category": "legal",
+      "expected_fact_types": ["legal", "product_liability"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["product liability", "defective", "compensation"]
+    }
+  },
+  {
+    "input": "How do you communicate progress updates to clients?",
+    "metadata": {
+      "question_category": "policy",
+      "expected_fact_types": ["policy", "communication"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["update", "communicate", "portal"]
+    }
+  },
+  {
+    "input": "What is the process for appealing a denied insurance claim?",
+    "metadata": {
+      "question_category": "procedure",
+      "expected_fact_types": ["procedure", "insurance"],
+      "expected_source_types": ["knowledge_base"],
+      "expected_answer_contains": ["appeal", "denied", "insurance"]
+    }
+  }
+]

@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Data
+data/
+*.duckdb
+
+# dbt
+transform/quality_metrics/target/
+transform/quality_metrics/dbt_packages/
+transform/quality_metrics/logs/
+
+# Dashboard
+dashboard/.evidence/
+dashboard/node_modules/
+dashboard/.svelte-kit/
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+!.env.example
